@@ -9,11 +9,20 @@ int main(){
 
 	std::array<std::string, 3> mostCommonID {Day1::getThreeMostOften(lineCollection)};
 
-	int finalMultiplication {1};
+	std::array<std::string, 3> leastCommonID {Day1::getThreeLeastOften(lineCollection)};
+
+	int finalMostMultiplication {1};
+
+	int finalLeastMultiplication {1};
 
 	for(std::string idString : mostCommonID){
-		finalMultiplication *= std::stoi(idString);	
+		finalMostMultiplication *= std::stoi(idString);	
+	}
+
+	for(std::string idString : leastCommonID){
+		finalLeastMultiplication *= std::stoi(idString);	
 	}
 	
-	std::cout << "The final value is: " << finalMultiplication << "\n";
+	std::cout << "The final common value is: " << finalMostMultiplication << "\n";
+	std::cout << "The final least common value is: " << finalLeastMultiplication << "\n";
 }
