@@ -13,4 +13,5 @@ target_link_libraries(tests
 	PRIVATE
 		Catch2::Catch2WithMain
 		day1_lib
+		day2_lib
 )

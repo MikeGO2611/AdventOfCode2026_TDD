@@ -10,5 +10,6 @@ set(CMAKE_CXX_FLAGS_DEBUG "${CMAKE_CXX_FLAGS_DEBUG} -ggdb -Wall -Werror")
 set(CMAKE_EXPORT_COMPILE_COMMANDS True)
 
 add_subdirectory(src/day1)
+add_subdirectory(src/day2)
 
 add_subdirectory(tests)
